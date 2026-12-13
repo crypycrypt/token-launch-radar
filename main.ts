@@ -122,4 +122,6 @@ for (const n of shots) if (!IMAGE_NAME.test(n)) fail(`screenshots/${n}: bad name
 
 writeFileSync(join(out, 'dossier.json'), buildDossier(out, { text_max_bytes: TEXT_MAX_BYTES, screenshots: { max: 4, max_bytes: 524_288 }, dashboard: { max_files: 400, max_bytes: 4_194_304 } }));
 
-process.stdout.write(`launch radar ${model.version}: ${snapshot.protocols.length} protocols, ${board.length} pre-token rows ranked (${radar.watch_n} watchlist covered), ${radar.live.length} live-token comps, ${radar.excluded.length} derivatives set aside\n`);
+const top = board[0]!;
+process.stdout.write(`launch radar ${model.version}: #1 ${top.name} at $${(top.implied_value_usd / 1e6).toFixed(1)}M implied; `);
+process.stdout.write(`${model.version}:${snapshot.protocols.length} protocols, ${board.length} pre-token rows ranked (${radar.watch_n} watchlist covered), ${radar.live.length} live-token comps, ${radar.excluded.length} derivatives set aside\n`);

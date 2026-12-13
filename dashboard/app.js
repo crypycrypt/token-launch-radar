@@ -246,6 +246,11 @@
     var t = e.target.closest('[data-go]');
     if (t) location.hash = t.getAttribute('data-go');
   });
+  document.addEventListener('keydown', function (e) {
+    var typing = /INPUT|SELECT/.test(e.target.tagName);
+    if (e.key === '/' && !typing && $('q')) { e.preventDefault(); $('q').focus(); }
+    else if (e.key === 'Escape' && parse().path !== 'board') location.hash = '#/board';
+  });
   window.addEventListener('hashchange', route);
   renderKpis();
   route();
