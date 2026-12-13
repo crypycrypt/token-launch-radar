@@ -1,0 +1,7 @@
+{
+  "name": "launch-radar",
+  "private": true,
+  "type": "module",
+  "description": "Pre-token launch radar over a sealed DefiLlama snapshot",
+  "license": "MIT"
+}

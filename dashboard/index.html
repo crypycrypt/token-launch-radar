@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch Radar - pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="sweep" aria-hidden="true"></span><b>LAUNCH RADAR</b><span class="ver" id="ver"></span></div>
+  <div class="src" id="src"></div>
+  <nav class="tabs" id="tabs">
+    <a href="#/board" data-tab="board">Board</a>
+    <a href="#/model" data-tab="model">Value model</a>
+    <a href="#/live" data-tab="live">Live comps</a>
+  </nav>
+</header>
+<section class="kpis" id="kpis"></section>
+<main id="view"></main>
+<footer class="foot">Implied value is this radar's model claim from DefiLlama's own figures, not a price forecast. "No token" means the record carries none, never that the protocol has none. Not financial advice.</footer>
+<script src="../data.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
